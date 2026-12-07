@@ -1,63 +1,94 @@
-# Titipin — Jastip Jepang
+# Titipin
 
-Aplikasi web full-stack untuk jastip (jasa titip): trip multi-negara, katalog, pesanan,
-pembayaran DP simulasi, pelacakan status, dan dashboard admin privat.
+**Jastip Jepang, titip apa aja.** Demo aplikasi full-stack untuk bisnis jasa titip:
+katalog produk, form pesanan, checkout DP simulasi, pelacakan status per item, dan
+dashboard admin privat.
 
-Semua teks UI berbahasa Indonesia. Pembayaran **simulasi** — tidak ada payment gateway
-sungguhan yang terhubung.
+[![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-## Fitur publik
+**Live demo:** [custom-mtv-eggs-award.trycloudflare.com](https://custom-mtv-eggs-award.trycloudflare.com)  
+**Admin panel:** [`/admin`](https://custom-mtv-eggs-award.trycloudflare.com/admin) — email & password diatur lewat environment variable, tidak disimpan di repo.
 
-- **Beranda** — trip yang sedang buka (tujuan, tanggal belanja, deadline).
-- **Katalog** — barang milik trip aktif, harga asing + Rupiah, pencarian, filter kategori.
-- **Form titip** — data pelanggan, pilih barang + jumlah, request khusus multi-baris.
+> Demo memakai Cloudflare Quick Tunnel + PostgreSQL lokal. URL aktif selama mesin demo
+> menyala. Semua pembayaran adalah **simulasi**; tidak ada payment gateway sungguhan.
+
+![Titipin — beranda](docs/screenshots/home.jpg)
+
+## Fitur
+
+### Halaman publik
+- **Beranda** — trip yang sedang buka, tanggal belanja, deadline, dan cara titip.
+- **Katalog** — produk dengan foto, toko, harga asing, dan harga Rupiah.
+- **Form titip** — data pelanggan, pilih barang + qty, dan request khusus multi-baris.
 - **Checkout** — total, DP 50%, QRIS / transfer bank / e-wallet, mock payment.
-- **Konfirmasi** — kode pesanan, ringkasan, tombol WhatsApp ke `6281200000000`.
-- **Cek status** — status 4 tahap tiap item, DP dibayar/Lunas, pelunasan simulasi.
+- **Konfirmasi** — kode pesanan, ringkasan, dan tombol WhatsApp ke admin.
+- **Cek status** — progres 4 tahap per item, status DP/Lunas, dan pelunasan simulasi.
 
-## Dashboard admin
-
-Akses lewat `/admin` dengan **email + password** (bukan PIN).
-
-- **Trip** — buat trip baru: negara, kota, tanggal belanja, deadline, mata uang
-  (JPY/KRW/SGD/THB/USD + kode lain), kurs Rupiah, markup default.
-- **Katalog** — tambah barang dengan upload foto/URL, harga mata uang trip, hitung
-  harga Rupiah otomatis, dan override manual per item.
+### Dashboard admin
+- **Multi-trip** — buat trip dengan tujuan, tanggal, deadline, mata uang, kurs, dan markup.
+- **Katalog per trip** — upload foto, harga mata uang asing, hitung harga Rupiah otomatis,
+  override harga per item.
 - **Ringkasan trip** — jumlah pesanan, omzet, modal, margin, DP terkumpul, sisa tagihan.
-- **Order** — tabel semua pesanan + detail item, pembayaran, dan pelanggan.
-- **Status per item** — tombol satu klik: Dicari / Ketemu / Dibeli / Dikirim.
-  Halaman publik langsung ikut berubah.
-- **Request khusus** — status sama seperti item katalog; harganya diisi dari dashboard.
-- **Pelanggan** — nomor WhatsApp, riwayat pesanan, total belanja, sisa tagihan.
-- **Reset data contoh** — membuat ulang 8 pelanggan + 15 pesanan contoh. Pesanan asli
-  (non-contoh) tidak dihapus.
+- **Order** — tabel pesanan + detail item, pembayaran, dan pelanggan.
+- **Status satu klik** — Dicari / Ketemu / Dibeli / Dikirim; halaman publik langsung berubah.
+- **Request khusus** — status sama seperti item katalog; harga diisi dari dashboard.
+- **Pelanggan** — WhatsApp, riwayat pesanan, total belanja, dan sisa tagihan.
+- **Reset data contoh** — membuat ulang 8 pelanggan + 15 pesanan contoh tanpa menghapus
+  pesanan asli.
+
+### Galeri
+
+| Publik | Admin |
+| --- | --- |
+| ![Katalog](docs/screenshots/catalog.jpg) | ![Dashboard admin](docs/screenshots/admin.jpg) |
+| ![Cek status](docs/screenshots/status.jpg) | ![Kelola pesanan](docs/screenshots/admin-order.jpg) |
+
+<p align="center">
+  <img src="docs/screenshots/mobile.jpg" alt="Tampilan mobile" width="280" />
+</p>
+
+## Rumus harga
+
+```text
+harga Rupiah = ceil(harga asing × kurs × (1 + markup) / 1000) × 1000
+```
+
+Override per item akan menggantikan hasil rumus di atas. Contoh trip Jepang:
+JPY 980 × Rp 120 × 1,2 → **Rp 142.000**.
 
 ## Stack
 
-- Next.js 16 (App Router, Server Actions) + React 19 + TypeScript
-- Tailwind CSS 4
-- PostgreSQL (driver `pg`, tanpa ORM)
-- Upload foto disimpan di folder `uploads/` dan disajikan lewat `/api/uploads/...`
-- Foto produk contoh dari [Pexels](https://www.pexels.com/license/) (bebas dipakai), sudah dipangkas dan diseragamkan. Ilustrasi SVG lama tetap tersimpan sebagai aset cadangan.
+- **Next.js 16** (App Router, Server Actions, standalone output)
+- **React 19** + **TypeScript**
+- **Tailwind CSS 4**
+- **PostgreSQL** dengan driver `pg` (tanpa ORM)
+- Upload foto lokal + route `/api/uploads/[file]`
+- Auth admin: cookie sesi HMAC, email + password dari env
 
 ## Menjalankan lokal
 
 ```bash
+git clone https://github.com/tuxkeren/titipin.git
+cd titipin
 npm install
 cp .env.example .env
-# sesuaikan DATABASE_URL + kredensial admin
+# sesuaikan DATABASE_URL dan kredensial admin
 npm run db:setup
 npm run dev
 ```
 
-Buka http://localhost:3000, panel admin di `/admin`.
+Buka `http://localhost:3000`. Panel admin ada di `/admin`.
 
 ### Environment
 
 | Variabel | Keterangan |
 | --- | --- |
 | `DATABASE_URL` | Connection string PostgreSQL |
-| `ADMIN_EMAIL` | Email admin (default `admin@titipin.id`) |
+| `ADMIN_EMAIL` | Email admin |
 | `ADMIN_PASSWORD` | Password admin |
 | `ADMIN_SESSION_SECRET` | Secret untuk cookie sesi admin |
 | `UPLOAD_DIR` | Folder penyimpanan foto upload (default `./uploads`) |
@@ -67,44 +98,50 @@ Buka http://localhost:3000, panel admin di `/admin`.
 | Kode | Kondisi |
 | --- | --- |
 | `TTP-SMPL01` | Lunas, semua barang selesai |
-| `TTP-SMPL03` | DP dibayar, status masih Dicari/Ketemu |
+| `TTP-SMPL03` | DP dibayar, masih Dicari/Ketemu |
 | `TTP-SMPL13` | DP dibayar, semua barang Dibeli → siap uji “Lunasi sekarang” |
-| `TTP-DEMO1` | Data lama, tetap dipertahankan |
 
-## Rumus harga
+## Struktur proyek
 
+```text
+src/
+  app/
+    page.tsx                 # beranda
+    katalog/                 # katalog publik
+    titip/                   # form titip
+    checkout/[code]/         # checkout + mock payment
+    konfirmasi/[code]/       # konfirmasi + WhatsApp
+    status/                  # cek status titipan
+    admin/                   # dashboard privat
+    api/                     # health check + upload
+  components/                # UI publik & admin
+  lib/                       # data, order, auth, currency, sample data
+  data/sample.json           # data contoh 8 pelanggan + 15 pesanan
+db/
+  schema.sql                 # skema + migrasi idempoten
+scripts/
+  seed.mjs                   # seed non-destruktif
+  backup.sh                  # backup harian
+  deploy-local.sh            # build + restart service
 ```
-harga Rupiah = ceil(harga asing × kurs × (1 + markup) / 1000) × 1000
-```
 
-Override per item akan menggantikan hasil rumus di atas.
-
-## Produksi
+## Deploy
 
 ```bash
 npm run build
 npm run db:setup
 ```
 
-Build memakai `output: "standalone"`:
+Build memakai `output: "standalone"`. Lihat [`DEPLOYMENT.md`](DEPLOYMENT.md) untuk
+systemd, Cloudflare Tunnel, dan langkah pindah ke cloud/SuperComputer. Tersedia juga
+`Dockerfile` dan `compose.yml`.
 
-```bash
-cp -r public .next/standalone/
-cp -r .next/static .next/standalone/.next/
-DATABASE_URL=... ADMIN_EMAIL=... ADMIN_PASSWORD=... ADMIN_SESSION_SECRET=... \
-  PORT=3010 node .next/standalone/server.js
-```
+## Lisensi
 
-Health check: `GET /api/health`.
+[MIT](LICENSE) © 2026 Athailah
 
-### Deploy di SuperComputer
+## Kredit
 
-1. Buat PostgreSQL managed, salin connection string.
-2. Set env `DATABASE_URL`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `ADMIN_SESSION_SECRET`,
-   `UPLOAD_DIR`.
-3. `npm ci && npm run build`
-4. `npm run db:setup` sekali untuk tabel + data contoh.
-5. Start `node .next/standalone/server.js` pada port yang diekspos.
-6. Pastikan folder `UPLOAD_DIR` persisten (volume) agar foto barang tidak hilang.
-
-`Dockerfile` dan `compose.yml` juga tersedia.
+- Foto produk contoh dari [Pexels](https://www.pexels.com/license/) (bebas dipakai).
+- Ilustrasi hero dan aset SVG dibuat khusus untuk demo ini.
+- Dibangun dengan Next.js, Tailwind CSS, dan PostgreSQL.
