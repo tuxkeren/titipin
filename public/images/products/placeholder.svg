@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Foto produk belum tersedia">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF8F2"/>
+      <stop offset="1" stop-color="#F5E4D5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" rx="48" fill="url(#bg)"/>
+  <circle cx="648" cy="160" r="120" fill="#F5CDB1" opacity=".55"/>
+  <circle cx="150" cy="650" r="88" fill="#F1D8C4" opacity=".7"/>
+  <g filter="drop-shadow(0 18px 18px rgba(120,70,30,.16))">
+    <path d="M250 330h300v260H250z" fill="#FFFFFF" stroke="#E7D1BE" stroke-width="10" rx="20"/>
+    <path d="M250 330l150-90 150 90" fill="none" stroke="#E7D1BE" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M362 460c0-24 18-42 38-42s38 18 38 42c0 28-18 50-38 50s-38-22-38-50Z" fill="#F3DCC9"/>
+    <path d="M386 452c8-10 20-10 28 0" fill="none" stroke="#C99E7C" stroke-width="7" stroke-linecap="round"/>
+    <path d="M400 510v22" stroke="#C99E7C" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="700" text-anchor="middle" font-family="system-ui, sans-serif" font-size="27" font-weight="700" fill="#9A7A63">Foto produk menyusul</text>
+</svg>

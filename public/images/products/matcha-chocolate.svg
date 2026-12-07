@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Ilustrasi cokelat matcha box">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8FBF3"/>
+      <stop offset="1" stop-color="#E5EED8"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#89A574"/>
+      <stop offset="1" stop-color="#5F7F4D"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F6EEDF"/>
+      <stop offset="1" stop-color="#E6D8C1"/>
+    </linearGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#3E552F" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" rx="48" fill="url(#bg)"/>
+  <circle cx="652" cy="158" r="120" fill="#CFDEBC" opacity=".65"/>
+  <circle cx="142" cy="650" r="90" fill="#D8E4C9" opacity=".8"/>
+  <path d="M635 520c38-18 72-6 86 24-34 18-68 8-86-24Z" fill="#A7BE8F"/>
+  <g filter="url(#sh)">
+    <path d="M240 330l150-56 190 64-150 58Z" fill="#6E8D59"/>
+    <path d="M240 330v218l190 72 150-58V362L430 424Z" fill="url(#box)"/>
+    <path d="M240 330l190 94v196l-190-72Z" fill="#7E9B69"/>
+    <path d="M430 424l150-62v218l-150 58Z" fill="#5A7948"/>
+    <path d="M268 366l134 60v150l-134-54Z" fill="url(#band)" opacity=".95"/>
+    <path d="M430 424l122-50v144l-122 46Z" fill="#F3E9D8" opacity=".9"/>
+    <circle cx="336" cy="432" r="26" fill="#7C9A66"/>
+    <path d="M330 426c8 8 18 8 26 0" stroke="#E9F0E1" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <rect x="302" y="476" width="68" height="9" rx="4.5" fill="#D9CBB4"/>
+    <rect x="314" y="498" width="44" height="7" rx="3.5" fill="#E4D8C5"/>
+  </g>
+  <g filter="url(#sh)">
+    <rect x="296" y="616" width="112" height="76" rx="14" fill="#4E6B3F" transform="rotate(-8 352 654)"/>
+    <rect x="312" y="630" width="80" height="48" rx="8" fill="#6F8F58" transform="rotate(-8 352 654)"/>
+    <rect x="424" y="628" width="112" height="76" rx="14" fill="#5C7A4A" transform="rotate(7 480 666)"/>
+    <rect x="440" y="642" width="80" height="48" rx="8" fill="#7B9A64" transform="rotate(7 480 666)"/>
+  </g>
+  <g fill="#9FB68A">
+    <ellipse cx="200" cy="270" rx="14" ry="8" transform="rotate(-30 200 270)"/>
+    <ellipse cx="230" cy="244" rx="11" ry="6" transform="rotate(20 230 244)"/>
+  </g>
+</svg>

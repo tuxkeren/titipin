@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Ilustrasi set alat tulis">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBF8F4"/>
+      <stop offset="1" stop-color="#EDE1D5"/>
+    </linearGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#5A4634" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" rx="48" fill="url(#bg)"/>
+  <circle cx="650" cy="160" r="120" fill="#E7D5C3" opacity=".6"/>
+  <circle cx="148" cy="650" r="88" fill="#EFE1D3" opacity=".85"/>
+  <g filter="url(#sh)" transform="rotate(-6 360 380)">
+    <rect x="242" y="240" width="290" height="350" rx="18" fill="#E9A66B"/>
+    <rect x="242" y="240" width="40" height="350" rx="18" fill="#D98D50"/>
+    <rect x="292" y="286" width="200" height="116" rx="12" fill="#FFF8EF"/>
+    <rect x="312" y="314" width="118" height="10" rx="5" fill="#D9C3AE"/>
+    <rect x="312" y="338" width="150" height="8" rx="4" fill="#E5D4C3"/>
+    <rect x="312" y="360" width="92" height="8" rx="4" fill="#E5D4C3"/>
+    <circle cx="452" cy="510" r="24" fill="#FFF8EF" opacity=".8"/>
+  </g>
+  <g filter="url(#sh)">
+    <rect x="540" y="268" width="22" height="220" rx="11" fill="#5F7F6B" transform="rotate(14 551 378)"/>
+    <path d="M551 268l11-34 11 34Z" fill="#E9C7A1" transform="rotate(14 551 378)"/>
+    <rect x="500" y="320" width="20" height="200" rx="10" fill="#EA580C" transform="rotate(-9 510 420)"/>
+    <path d="M510 320l-10-30-10 30Z" fill="#2E2A27" transform="rotate(-9 510 420)"/>
+  </g>
+  <g filter="url(#sh)">
+    <rect x="190" y="520" width="280" height="76" rx="26" fill="#8FB3A1" transform="rotate(3 330 558)"/>
+    <path d="M210 540c60-16 150-16 240 0" stroke="#A8C7B7" stroke-width="7" fill="none" opacity=".75"/>
+    <circle cx="330" cy="558" r="9" fill="#EAF3EE"/>
+    <rect x="460" y="560" width="170" height="30" rx="15" fill="#F0DFC6" transform="rotate(-4 545 575)"/>
+    <g stroke="#C9A97F" stroke-width="4" stroke-linecap="round" transform="rotate(-4 545 575)">
+      <path d="M482 568v14"/><path d="M498 568v14"/><path d="M514 568v14"/><path d="M530 568v14"/>
+    </g>
+  </g>
+  <g fill="#C9A98A" opacity=".8">
+    <circle cx="614" cy="330" r="5"/>
+    <circle cx="636" cy="352" r="4"/>
+    <circle cx="600" cy="600" r="6"/>
+  </g>
+</svg>

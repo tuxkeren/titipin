@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Ilustrasi sunscreen gel SPF50">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF7EF"/>
+      <stop offset="1" stop-color="#FCE7D6"/>
+    </linearGradient>
+    <linearGradient id="tube" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".55" stop-color="#FFFDFB"/>
+      <stop offset="1" stop-color="#F2E4D9"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F97316"/>
+      <stop offset="1" stop-color="#D9480F"/>
+    </linearGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#9A4A1C" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" rx="48" fill="url(#bg)"/>
+  <circle cx="656" cy="146" r="128" fill="#F7C9A8" opacity=".5"/>
+  <circle cx="132" cy="660" r="96" fill="#F3D6BE" opacity=".6"/>
+  <path d="M96 250c40-28 88-20 108 8" fill="none" stroke="#E8B98F" stroke-width="10" stroke-linecap="round" opacity=".55"/>
+  <path d="M676 570c-34 4-58 30-58 58" fill="none" stroke="#E8B98F" stroke-width="10" stroke-linecap="round" opacity=".55"/>
+  <g filter="url(#sh)">
+    <rect x="306" y="232" width="188" height="366" rx="34" fill="url(#tube)"/>
+    <path d="M306 300c40 34 148 34 188 0v264c0 20-16 34-34 34H340c-18 0-34-14-34-34Z" fill="#FFFFFF" opacity=".6"/>
+    <rect x="322" y="158" width="156" height="86" rx="26" fill="url(#cap)"/>
+    <rect x="328" y="166" width="144" height="18" rx="9" fill="#FB923C" opacity=".55"/>
+    <rect x="352" y="140" width="96" height="26" rx="13" fill="#C2410C"/>
+    <rect x="336" y="340" width="128" height="176" rx="18" fill="#FFF4E8"/>
+    <circle cx="400" cy="390" r="27" fill="#F59E0B"/>
+    <g stroke="#F59E0B" stroke-width="7" stroke-linecap="round">
+      <path d="M400 344v-14"/><path d="M400 450v14"/>
+      <path d="M354 394h-14"/><path d="M460 394h14"/>
+      <path d="M368 362l-10-10"/><path d="M442 362l10-10"/>
+      <path d="M368 426l-10 10"/><path d="M442 426l10 10"/>
+    </g>
+    <rect x="362" y="458" width="76" height="10" rx="5" fill="#E7C9AF"/>
+    <rect x="372" y="480" width="56" height="8" rx="4" fill="#EFD8C6"/>
+    <path d="M348 536c14-22 42-22 56 0" fill="none" stroke="#C7D8B6" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <path d="M596 268c34-26 62-22 78 4-30 16-58 14-78-4Z" fill="#A8BE8E"/>
+  <path d="M584 260c-6-26 2-46 24-58 12 28 4 50-24 58Z" fill="#8DA772"/>
+</svg>

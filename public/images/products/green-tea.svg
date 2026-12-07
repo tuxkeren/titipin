@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Ilustrasi bubuk teh hijau 100 gram">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5FAF0"/>
+      <stop offset="1" stop-color="#DDEBCF"/>
+    </linearGradient>
+    <linearGradient id="pouch" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9DB987"/>
+      <stop offset="1" stop-color="#6E9058"/>
+    </linearGradient>
+    <linearGradient id="powder" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9DBF55"/>
+      <stop offset="1" stop-color="#6E8F35"/>
+    </linearGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="20" stdDeviation="22" flood-color="#3C542B" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" rx="48" fill="url(#bg)"/>
+  <circle cx="646" cy="160" r="120" fill="#C9DDB6" opacity=".7"/>
+  <circle cx="148" cy="646" r="90" fill="#D6E5C7" opacity=".85"/>
+  <path d="M640 520c38-18 70-4 84 26-34 18-66 6-84-26Z" fill="#A7BE8F"/>
+  <g filter="url(#sh)">
+    <path d="M282 246h236l-14 330c-1 16-14 28-30 28H326c-16 0-29-12-30-28Z" fill="url(#pouch)"/>
+    <path d="M282 246l18-28h200l18 28Z" fill="#C3D6B1"/>
+    <path d="M304 218h28v40h-28Zm164 0h28v40h-28Z" fill="#87A56F"/>
+    <rect x="330" y="332" width="140" height="166" rx="18" fill="#F7F2E4"/>
+    <path d="M400 366c22 0 38 20 38 44 0 26-18 44-38 44s-38-18-38-44c0-24 16-44 38-44Z" fill="#B7CE8D"/>
+    <path d="M400 380c-12 12-12 34 0 46 12-12 12-34 0-46Z" fill="#8DAF5E"/>
+    <path d="M400 380c8-16 28-22 44-16-6 18-24 26-44 16Z" fill="#7C9E4E"/>
+    <rect x="356" y="466" width="88" height="8" rx="4" fill="#D8CFB8"/>
+    <rect x="370" y="486" width="60" height="7" rx="3.5" fill="#E4DCC9"/>
+  </g>
+  <g filter="url(#sh)">
+    <ellipse cx="560" cy="604" rx="104" ry="34" fill="#6B5947" opacity=".22"/>
+    <path d="M470 548c0-24 40-42 90-42s90 18 90 42v40c0 28-40 48-90 48s-90-20-90-48Z" fill="#F3EEE4"/>
+    <ellipse cx="560" cy="548" rx="90" ry="42" fill="#E6DECD"/>
+    <ellipse cx="560" cy="544" rx="72" ry="28" fill="url(#powder)"/>
+    <path d="M512 538c22-14 74-14 96 0" stroke="#B6D46B" stroke-width="8" stroke-linecap="round" fill="none"/>
+  </g>
+  <g stroke="#8DA772" stroke-width="5" stroke-linecap="round" fill="none" opacity=".75">
+    <path d="M188 300c22-20 44-20 66 0"/>
+    <path d="M214 330c16-14 32-14 48 0"/>
+  </g>
+</svg>

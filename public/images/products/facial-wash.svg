@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Ilustrasi facial wash">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4FBF8"/>
+      <stop offset="1" stop-color="#DDEEE6"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".6" stop-color="#FBFEFC"/>
+      <stop offset="1" stop-color="#E4EFE9"/>
+    </linearGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#2F6B52" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" rx="48" fill="url(#bg)"/>
+  <circle cx="648" cy="170" r="118" fill="#BFE0D0" opacity=".6"/>
+  <circle cx="154" cy="640" r="86" fill="#CDE8DB" opacity=".7"/>
+  <g filter="url(#sh)">
+    <rect x="294" y="264" width="212" height="332" rx="58" fill="url(#bottle)"/>
+    <rect x="344" y="222" width="112" height="54" rx="16" fill="#E7F1EC"/>
+    <rect x="368" y="176" width="64" height="56" rx="14" fill="#D8E8E1"/>
+    <path d="M368 184h-42c-12 0-18 8-18 18v10c0 8 6 14 14 14h46Z" fill="#8FB7A5"/>
+    <rect x="322" y="352" width="156" height="168" rx="20" fill="#F2FBF6"/>
+    <circle cx="368" cy="400" r="16" fill="#7FB39C" opacity=".8"/>
+    <circle cx="414" cy="382" r="10" fill="#A9CDBD"/>
+    <circle cx="438" cy="414" r="7" fill="#A9CDBD"/>
+    <circle cx="386" cy="430" r="6" fill="#A9CDBD"/>
+    <rect x="348" y="462" width="104" height="9" rx="4.5" fill="#CFE3D8"/>
+    <rect x="360" y="484" width="80" height="8" rx="4" fill="#DDEBE3"/>
+    <path d="M294 330c52 30 160 30 212 0" fill="none" stroke="#FFFFFF" stroke-width="8" opacity=".65"/>
+  </g>
+  <g fill="#FFFFFF" opacity=".85">
+    <circle cx="228" cy="300" r="18"/>
+    <circle cx="258" cy="264" r="10"/>
+    <circle cx="206" cy="256" r="7"/>
+    <circle cx="580" cy="392" r="15"/>
+    <circle cx="610" cy="424" r="8"/>
+  </g>
+  <path d="M540 560c28-32 74-30 98 2-30 26-72 24-98-2Z" fill="#9BC3AF"/>
+  <path d="M556 546c-10-24-6-48 14-64 16 22 14 48-14 64Z" fill="#7FAE97"/>
+</svg>

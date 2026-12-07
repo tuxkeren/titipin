@@ -1,0 +1,467 @@
+{
+  "trip": {
+    "country": "Jepang",
+    "city": "Tokyo & Osaka",
+    "currency": "JPY",
+    "exchangeRate": 120,
+    "markupPercent": 20,
+    "note": "Muter Tokyo–Osaka, fokus drugstore, toko oleh-oleh, dan pakaian.",
+    "startDay": 10,
+    "endDay": 18,
+    "deadlineDaysBeforeStart": 7
+  },
+  "products": [
+    {
+      "id": "sunscreen",
+      "name": "Sunscreen gel SPF50",
+      "store": "Drugstore",
+      "category": "Perawatan",
+      "priceForeign": 980,
+      "image": "/images/products/sunscreen.jpg",
+      "description": "Gel ringan, cepat meresap, nggak lengket. Cocok buat cuaca panas."
+    },
+    {
+      "id": "facial-wash",
+      "name": "Facial wash",
+      "store": "Drugstore",
+      "category": "Perawatan",
+      "priceForeign": 650,
+      "image": "/images/products/facial-wash.jpg",
+      "description": "Sabun cuci muka lembut, busanya halus, bikin wajah fresh."
+    },
+    {
+      "id": "sheet-mask",
+      "name": "Sheet mask isi 30",
+      "store": "Drugstore",
+      "category": "Perawatan",
+      "priceForeign": 1500,
+      "image": "/images/products/sheet-mask.jpg",
+      "description": "Satu box isi 30 lembar. Stok bulanan buat self-care di rumah."
+    },
+    {
+      "id": "matcha-chocolate",
+      "name": "Cokelat matcha box",
+      "store": "Toko oleh-oleh",
+      "category": "Makanan",
+      "priceForeign": 1200,
+      "image": "/images/products/matcha-chocolate.jpg",
+      "description": "Cokelat matcha creamy, kemasan box cantik buat oleh-oleh."
+    },
+    {
+      "id": "potato-snack",
+      "name": "Snack kentang isi 6",
+      "store": "Minimarket",
+      "category": "Makanan",
+      "priceForeign": 860,
+      "image": "/images/products/potato-snack.jpg",
+      "description": "Keripik kentang gurih, satu pak isi 6 bungkus kecil."
+    },
+    {
+      "id": "green-tea",
+      "name": "Bubuk teh hijau 100 g",
+      "store": "Supermarket",
+      "category": "Minuman",
+      "priceForeign": 1080,
+      "image": "/images/products/green-tea.jpg",
+      "description": "Matcha latte starter pack. Tinggal seduh, tinggal nikmatin."
+    },
+    {
+      "id": "basic-tshirt",
+      "name": "Kaos basic",
+      "store": "Toko pakaian",
+      "category": "Pakaian",
+      "priceForeign": 1990,
+      "image": "/images/products/basic-tshirt.jpg",
+      "description": "Katun tebal, potongan simpel, gampang dipadukan."
+    },
+    {
+      "id": "light-jacket",
+      "name": "Jaket ringan",
+      "store": "Toko pakaian",
+      "category": "Pakaian",
+      "priceForeign": 5990,
+      "image": "/images/products/light-jacket.jpg",
+      "description": "Jaket tipis tahan angin, ringan dibawa ke mana-mana."
+    },
+    {
+      "id": "tumbler",
+      "name": "Tumbler stainless 500 ml",
+      "store": "Toko peralatan rumah",
+      "category": "Rumah tangga",
+      "priceForeign": 2200,
+      "image": "/images/products/tumbler.jpg",
+      "description": "Stainless anti karat, tahan panas dan dingin seharian."
+    },
+    {
+      "id": "stationery",
+      "name": "Set alat tulis",
+      "store": "Toko alat tulis",
+      "category": "Alat tulis",
+      "priceForeign": 1320,
+      "image": "/images/products/stationery.jpg",
+      "description": "Buku catatan, pen, penggaris, plus tempat pensil. Siap kuliah."
+    }
+  ],
+  "customers": [
+    {
+      "name": "Rani Putri",
+      "whatsapp": "6281200000001",
+      "address": "Jl. Kemang Selatan No. 12, Jakarta Selatan, 12730"
+    },
+    {
+      "name": "Bagas Pratama",
+      "whatsapp": "6281200000002",
+      "address": "Jl. Raya Darmo No. 45, Surabaya, Jawa Timur, 60241"
+    },
+    {
+      "name": "Sinta Maharani",
+      "whatsapp": "6281200000003",
+      "address": "Jl. Cihampelas No. 88, Bandung, Jawa Barat, 40131"
+    },
+    {
+      "name": "Dewi Lestari",
+      "whatsapp": "6281200000004",
+      "address": "Jl. Malioboro No. 21, Yogyakarta, 55271"
+    },
+    {
+      "name": "Fajar Nugroho",
+      "whatsapp": "6281200000005",
+      "address": "Jl. Pandanaran No. 7, Semarang, Jawa Tengah, 50241"
+    },
+    {
+      "name": "Intan Permata",
+      "whatsapp": "6281200000006",
+      "address": "Jl. Basuki Rahmat No. 33, Malang, Jawa Timur, 65119"
+    },
+    {
+      "name": "Reza Maulana",
+      "whatsapp": "6281200000007",
+      "address": "Jl. Gatot Subroto No. 10, Denpasar, Bali, 80231"
+    },
+    {
+      "name": "Ayu Lestari",
+      "whatsapp": "6281200000008",
+      "address": "Jl. Jenderal Sudirman No. 5, Balikpapan, Kalimantan Timur, 76113"
+    }
+  ],
+  "orders": [
+    {
+      "code": "TTP-SMPL01",
+      "customer": 0,
+      "daysAgo": 18,
+      "method": "QRIS",
+      "payments": [
+        "DP",
+        "LUNAS"
+      ],
+      "items": [
+        {
+          "productId": "sunscreen",
+          "qty": 1,
+          "status": "DIKIRIM"
+        },
+        {
+          "productId": "sheet-mask",
+          "qty": 1,
+          "status": "DIBELI"
+        }
+      ]
+    },
+    {
+      "code": "TTP-SMPL02",
+      "customer": 1,
+      "daysAgo": 17,
+      "method": "BANK",
+      "payments": [
+        "DP",
+        "LUNAS"
+      ],
+      "items": [
+        {
+          "productId": "light-jacket",
+          "qty": 1,
+          "status": "DIBELI"
+        },
+        {
+          "productId": "basic-tshirt",
+          "qty": 2,
+          "status": "DIKIRIM"
+        }
+      ]
+    },
+    {
+      "code": "TTP-SMPL03",
+      "customer": 2,
+      "daysAgo": 16,
+      "method": "QRIS",
+      "payments": [
+        "DP"
+      ],
+      "items": [
+        {
+          "productId": "tumbler",
+          "qty": 1,
+          "status": "KETEMU"
+        },
+        {
+          "productId": "green-tea",
+          "qty": 2,
+          "status": "DICARI"
+        }
+      ]
+    },
+    {
+      "code": "TTP-SMPL04",
+      "customer": 3,
+      "daysAgo": 15,
+      "method": "EWALLET",
+      "payments": [
+        "DP",
+        "LUNAS"
+      ],
+      "items": [
+        {
+          "productId": "matcha-chocolate",
+          "qty": 2,
+          "status": "DIBELI"
+        },
+        {
+          "productId": "stationery",
+          "qty": 1,
+          "status": "DIKIRIM"
+        },
+        {
+          "productId": "potato-snack",
+          "qty": 1,
+          "status": "DIBELI"
+        }
+      ]
+    },
+    {
+      "code": "TTP-SMPL05",
+      "customer": 4,
+      "daysAgo": 14,
+      "method": "QRIS",
+      "payments": [
+        "DP",
+        "LUNAS"
+      ],
+      "items": [
+        {
+          "custom": true,
+          "name": "Sepatu lari ukuran 42",
+          "priceIdr": 550000,
+          "qty": 1,
+          "status": "DIBELI"
+        }
+      ]
+    },
+    {
+      "code": "TTP-SMPL06",
+      "customer": 5,
+      "daysAgo": 13,
+      "method": "BANK",
+      "payments": [
+        "DP"
+      ],
+      "items": [
+        {
+          "productId": "facial-wash",
+          "qty": 2,
+          "status": "DICARI"
+        }
+      ]
+    },
+    {
+      "code": "TTP-SMPL07",
+      "customer": 6,
+      "daysAgo": 12,
+      "method": "QRIS",
+      "payments": [
+        "DP"
+      ],
+      "items": [
+        {
+          "productId": "sunscreen",
+          "qty": 2,
+          "status": "DIBELI"
+        },
+        {
+          "custom": true,
+          "name": "Kacamata minus -2.00",
+          "qty": 1,
+          "status": "DICARI"
+        }
+      ]
+    },
+    {
+      "code": "TTP-SMPL08",
+      "customer": 7,
+      "daysAgo": 11,
+      "method": "BANK",
+      "payments": [
+        "DP",
+        "LUNAS"
+      ],
+      "items": [
+        {
+          "productId": "sheet-mask",
+          "qty": 1,
+          "status": "DIBELI"
+        },
+        {
+          "productId": "matcha-chocolate",
+          "qty": 1,
+          "status": "DIBELI"
+        }
+      ]
+    },
+    {
+      "code": "TTP-SMPL09",
+      "customer": 0,
+      "daysAgo": 10,
+      "method": "BANK",
+      "payments": [
+        "DP"
+      ],
+      "items": [
+        {
+          "productId": "light-jacket",
+          "qty": 1,
+          "status": "KETEMU"
+        }
+      ]
+    },
+    {
+      "code": "TTP-SMPL10",
+      "customer": 1,
+      "daysAgo": 9,
+      "method": "QRIS",
+      "payments": [
+        "DP"
+      ],
+      "items": [
+        {
+          "productId": "potato-snack",
+          "qty": 3,
+          "status": "DICARI"
+        },
+        {
+          "productId": "green-tea",
+          "qty": 1,
+          "status": "KETEMU"
+        }
+      ]
+    },
+    {
+      "code": "TTP-SMPL11",
+      "customer": 3,
+      "daysAgo": 8,
+      "method": "QRIS",
+      "payments": [
+        "DP",
+        "LUNAS"
+      ],
+      "items": [
+        {
+          "productId": "tumbler",
+          "qty": 1,
+          "status": "DIKIRIM"
+        },
+        {
+          "productId": "stationery",
+          "qty": 1,
+          "status": "DIKIRIM"
+        }
+      ]
+    },
+    {
+      "code": "TTP-SMPL12",
+      "customer": 4,
+      "daysAgo": 7,
+      "method": "EWALLET",
+      "payments": [
+        "DP",
+        "LUNAS"
+      ],
+      "items": [
+        {
+          "productId": "basic-tshirt",
+          "qty": 1,
+          "status": "DIBELI"
+        },
+        {
+          "productId": "facial-wash",
+          "qty": 1,
+          "status": "DIBELI"
+        },
+        {
+          "productId": "sunscreen",
+          "qty": 1,
+          "status": "DIBELI"
+        }
+      ]
+    },
+    {
+      "code": "TTP-SMPL13",
+      "customer": 5,
+      "daysAgo": 5,
+      "method": "QRIS",
+      "payments": [
+        "DP"
+      ],
+      "items": [
+        {
+          "custom": true,
+          "name": "Tas selempang kanvas",
+          "priceIdr": 320000,
+          "qty": 1,
+          "status": "DIBELI"
+        }
+      ]
+    },
+    {
+      "code": "TTP-SMPL14",
+      "customer": 6,
+      "daysAgo": 3,
+      "method": "EWALLET",
+      "payments": [
+        "DP"
+      ],
+      "items": [
+        {
+          "productId": "matcha-chocolate",
+          "qty": 2,
+          "status": "KETEMU"
+        },
+        {
+          "productId": "sheet-mask",
+          "qty": 1,
+          "status": "DICARI"
+        }
+      ]
+    },
+    {
+      "code": "TTP-SMPL15",
+      "customer": 7,
+      "daysAgo": 1,
+      "method": "QRIS",
+      "payments": [
+        "DP",
+        "LUNAS"
+      ],
+      "items": [
+        {
+          "productId": "light-jacket",
+          "qty": 1,
+          "status": "DIBELI"
+        },
+        {
+          "productId": "tumbler",
+          "qty": 1,
+          "status": "DIBELI"
+        }
+      ]
+    }
+  ]
+}

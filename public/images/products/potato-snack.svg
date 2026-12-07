@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Ilustrasi snack kentang isi 6">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFBEF"/>
+      <stop offset="1" stop-color="#FBEDC9"/>
+    </linearGradient>
+    <linearGradient id="bag1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD666"/>
+      <stop offset="1" stop-color="#F5A623"/>
+    </linearGradient>
+    <linearGradient id="bag2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE29A"/>
+      <stop offset="1" stop-color="#F7BE4C"/>
+    </linearGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#8A5A12" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" rx="48" fill="url(#bg)"/>
+  <circle cx="650" cy="154" r="118" fill="#F8DFA0" opacity=".7"/>
+  <circle cx="146" cy="650" r="88" fill="#F9E6B8" opacity=".9"/>
+  <g filter="url(#sh)">
+    <g transform="rotate(-12 280 420)">
+      <path d="M204 292h152v250c0 18-14 32-32 32h-88c-18 0-32-14-32-32Z" fill="url(#bag1)"/>
+      <path d="M204 292l16-26h120l16 26Z" fill="#E9A21E"/>
+      <path d="M220 266l8-16h96l8 16Z" fill="#D98E13"/>
+      <rect x="228" y="350" width="104" height="94" rx="14" fill="#FFF4D7"/>
+      <ellipse cx="280" cy="386" rx="30" ry="20" fill="#F5C13F"/>
+      <ellipse cx="268" cy="380" rx="10" ry="7" fill="#FFE28C"/>
+      <rect x="246" y="416" width="68" height="8" rx="4" fill="#E4C27A"/>
+    </g>
+    <g transform="rotate(9 520 386)">
+      <path d="M442 250h152v250c0 18-14 32-32 32h-88c-18 0-32-14-32-32Z" fill="url(#bag2)"/>
+      <path d="M442 250l16-26h120l16 26Z" fill="#F2B143"/>
+      <path d="M458 224l8-16h96l8 16Z" fill="#E39D2C"/>
+      <rect x="466" y="308" width="104" height="94" rx="14" fill="#FFF9E8"/>
+      <ellipse cx="518" cy="344" rx="30" ry="20" fill="#F5C13F"/>
+      <ellipse cx="506" cy="338" rx="10" ry="7" fill="#FFE9A8"/>
+      <rect x="484" y="374" width="68" height="8" rx="4" fill="#E4C27A"/>
+    </g>
+    <g transform="rotate(-5 398 540)">
+      <path d="M322 452h152v196c0 18-14 32-32 32h-88c-18 0-32-14-32-32Z" fill="#FFCF63"/>
+      <path d="M322 452l16-24h120l16 24Z" fill="#E9A21E"/>
+      <ellipse cx="398" cy="534" rx="40" ry="26" fill="#FFF4D7"/>
+      <ellipse cx="386" cy="526" rx="12" ry="8" fill="#FFE28C"/>
+      <rect x="360" y="580" width="76" height="9" rx="4.5" fill="#DDAE48"/>
+    </g>
+  </g>
+  <g fill="#D79A28">
+    <ellipse cx="196" cy="606" rx="15" ry="8" transform="rotate(-24 196 606)"/>
+    <ellipse cx="620" cy="608" rx="13" ry="7" transform="rotate(18 620 608)"/>
+    <circle cx="652" cy="280" r="5"/>
+    <circle cx="168" cy="292" r="6"/>
+  </g>
+</svg>
